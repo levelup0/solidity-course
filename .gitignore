@@ -4,3 +4,12 @@ package-lock.json
 cache/
 artifacts/
 .deps
+# added on cleanup
+.env
+.env.*
+!*.example
+.envconfig.js
+node_modules/
+.venv/
+.next/
+.DS_Store
